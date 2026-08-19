@@ -1,0 +1,6 @@
+digraph {
+	counts_sum_inv -> probs
+	counts -> probs
+	counts_sum -> counts_sum_inv
+	counts -> counts_sum
+}
